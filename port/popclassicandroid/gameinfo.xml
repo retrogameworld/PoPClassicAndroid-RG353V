@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<gameList>
+  <game>
+    <path>./Prince of Persia Classic Android.sh</path>
+    <name>Prince of Persia Classic</name>
+    <desc>Prince of Persia Classic (Ubisoft, 2012), the Android version: the game's own code from your APK on the handheld, with the RG353V's buttons (B jump, Y attack, X parry and climb), button prompts instead of touch hints, no shop, free revives and the cut-scenes. Needs your own APK and OBB in popclassicandroid/gamedata/: the first start sets them up.</desc>
+    <rating>0.8</rating>
+    <releasedate>20120913T000000</releasedate>
+    <image>./images/Prince of Persia Classic Android.png</image>
+    <developer>Ubisoft</developer>
+    <publisher>Ubisoft</publisher>
+    <genre>Platform</genre>
+    <players>1</players>
+  </game>
+</gameList>

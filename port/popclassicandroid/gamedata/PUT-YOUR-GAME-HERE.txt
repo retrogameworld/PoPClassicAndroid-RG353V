@@ -1,0 +1,6 @@
+Copy your Prince of Persia Classic APK and OBB (Android version 2.1, org.ubisoft.premium.POPClassic) into this folder.
+Any file names and sub-folders are fine, and so is an .xapk / .apkm / .zip that holds both.
+  - the APK: about 48 MB
+  - the OBB: main.1.org.ubisoft.premium.POPClassic.obb, about 186 MB (on a phone: Android/obb/org.ubisoft.premium.POPClassic/)
+The first start of the port finds them, moves them into popclassicandroid/game/ and sets the game up (about half a minute, once).
+See "Getting the game files" in the README.
